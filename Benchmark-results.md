@@ -4,4 +4,7 @@
 <tr><td>Nexus 5</td><td>Android 4.4.4</td><td>Component</td><td>14630 ms</td></tr>
 <tr><td>Nexus 5</td><td>Android 4.4.4</td><td>Browser Baseline</td><td>101 ms</td></tr>
 <tr><td>Nexus 5</td><td>Android 4.4.4</td><td>Browser Component</td><td>1112 ms</td></tr>
+
+<tr><td>Galaxy S4</td><td>Android 4.4.2</td><td>Baseline</td><td>14028 ms</td></tr>
+<tr><td>Galaxy S4</td><td>Android 4.4.2</td><td>Component</td><td>25803 ms</td></tr>
 </table>
