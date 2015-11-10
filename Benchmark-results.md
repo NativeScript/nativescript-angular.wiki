@@ -7,4 +7,6 @@
 
 <tr><td>Galaxy S4</td><td>Android 4.4.2</td><td>Baseline</td><td>14028 ms</td></tr>
 <tr><td>Galaxy S4</td><td>Android 4.4.2</td><td>Component</td><td>25803 ms</td></tr>
+<tr><td>Galaxy S4</td><td>Android 4.4.2</td><td>Browser Baseline</td><td>158 ms</td></tr>
+<tr><td>Galaxy S4</td><td>Android 4.4.2</td><td>Browser Component</td><td>2110 ms</td></tr>
 </table>
