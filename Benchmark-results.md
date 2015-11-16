@@ -13,3 +13,9 @@
 <tr><td>iPhone 5s</td><td>iOS 8.4</td><td>Baseline</td><td>2710 ms</td></tr>
 <tr><td>iPhone 5s</td><td>iOS 8.4</td><td>Component</td><td>7595 ms</td></tr>
 </table>
+
+<table>
+<tr><th>Device</th><th>OS</th><th>Test</th><th>Time</th></tr>
+<tr><td>Galaxy S4</td><td>Android 4.4.2</td><td>Baseline start (cold)</td><td>2695 ms</td></tr>
+<tr><td>Galaxy S4</td><td>Android 4.4.2</td><td>Baseline start (warm)</td><td>1659 ms</td></tr>
+</table>
