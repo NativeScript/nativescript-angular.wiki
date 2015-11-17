@@ -1,3 +1,8 @@
+# Versions
+
+* Angular 2 Alpha 44
+* NativeScript modules ~1.5 (unofficial build)
+
 # Tree Bench
 
 * Baseline: use plain NativeScript `Layout.addChild` calls
