@@ -16,6 +16,9 @@
 
 <table>
 <tr><th>Device</th><th>OS</th><th>Test</th><th>Time</th></tr>
+<tr><td>Nexus 5</td><td>Android 4.4.4</td><td>Baseline start (cold)</td><td>1495 ms</td></tr>
+<tr><td>Nexus 5</td><td>Android 4.4.4</td><td>Baseline start (warm)</td><td>1039 ms</td></tr>
+
 <tr><td>Galaxy S4</td><td>Android 4.4.2</td><td>Baseline start (cold)</td><td>2695 ms</td></tr>
 <tr><td>Galaxy S4</td><td>Android 4.4.2</td><td>Baseline start (warm)</td><td>1659 ms</td></tr>
 <tr><td>Galaxy S4</td><td>Android 4.4.2</td><td>Angular start (cold)</td><td>4377 ms</td></tr>
