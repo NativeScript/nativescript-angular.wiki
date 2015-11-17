@@ -1,5 +1,10 @@
 # Tree Bench
 
+* Baseline: use plain NativeScript `Layout.addChild` calls
+* Component: insert Angular components.
+* Browser Baseline: load the web app in Google Chrome mobile and insert using the DOM API.
+* Browser Component: web app in Google Chrome mobile using Angular components.
+
 <table>
 <tr><th>Device</th><th>OS</th><th>Test</th><th>Time</th></tr>
 <tr><td>Nexus 5</td><td>Android 4.4.4</td><td>Baseline</td><td>7965 ms</td></tr>
@@ -17,6 +22,11 @@
 </table>
 
 # Startup Time
+
+* Baseline: Plain NativeScript app using the "Hello world" template. Time measured between importing the `application` module and loading the main page.
+* Angular: An app containing the Angular codebase and the `nativescript-angular` package. Time measured between importing the `application` module including the base Angular objects (Component, View, etc) and the main page load. We also track the time it takes for the Angular bootstrap function to complete.
+* Cold: measuring startup time after installing the app.
+* Warm: measuring startup time after closing the app and then restarting it.
 
 <table>
 <tr><th>Device</th><th>OS</th><th>Test</th><th>Time</th></tr>
