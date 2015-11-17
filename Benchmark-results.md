@@ -44,6 +44,7 @@
 <tr><td>Galaxy S4</td><td>Android 4.4.2</td><td>Angular bootstrap (warm)</td><td>1055 ms</td></tr>
 
 <tr><td>iPhone 5s</td><td>iOS 8.4</td><td>Baseline start (cold)</td><td>649 ms</td></tr>
+<tr><td>iPhone 5s</td><td>iOS 8.4</td><td>Baseline start (warm)</td><td>486 ms</td></tr>
 <tr><td>iPhone 5s</td><td>iOS 8.4</td><td>Angular start (cold)</td><td>1531 ms</td></tr>
 <tr><td>iPhone 5s</td><td>iOS 8.4</td><td>Angular bootstrap (cold)</td><td>247 ms</td></tr>
 <tr><td>iPhone 5s</td><td>iOS 8.4</td><td>Angular start (hot)</td><td>1342 ms</td></tr>
