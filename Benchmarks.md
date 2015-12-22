@@ -44,9 +44,13 @@
 <tr><td>Nexus 5</td><td>Android 4.4.4</td><td>Angular start (webpack minified)</td><td>2050 ms</td></tr>
 <tr><td>Nexus 5</td><td>Android 4.4.4</td><td>Angular bootstrap (cold)</td><td>839 ms</td></tr>
 
-<tr><td>Galaxy S4</td><td>Android 4.4.2</td><td>Baseline start (cold)</td><td>2695 ms</td></tr>
-<tr><td>Galaxy S4</td><td>Android 4.4.2</td><td>Angular start (cold)</td><td>4377 ms</td></tr>
-<tr><td>Galaxy S4</td><td>Android 4.4.2</td><td>Angular bootstrap (warm)</td><td>1055 ms</td></tr>
+<tr><td>Galaxy S4</td><td>Android 4.4.2</td><td>Baseline start (cold)</td><td>2896 ms</td></tr>
+<tr><td>Galaxy S4</td><td>Android 4.4.2</td><td>Baseline start (webpack not minified)</td><td>2449 ms</td></tr>
+<tr><td>Galaxy S4</td><td>Android 4.4.2</td><td>Baseline start (webpack minified)</td><td>2446 ms</td></tr>
+<tr><td>Galaxy S4</td><td>Android 4.4.2</td><td>Angular start (cold)</td><td>5398 ms</td></tr>
+<tr><td>Galaxy S4</td><td>Android 4.4.2</td><td>Angular start (webpack not minified)</td><td>3534 ms</td></tr>
+<tr><td>Galaxy S4</td><td>Android 4.4.2</td><td>Angular start (webpack minified)</td><td>3838 ms !!!</td></tr>
+<tr><td>Galaxy S4</td><td>Android 4.4.2</td><td>Angular bootstrap (warm)</td><td>1462 ms</td></tr>
 
 <tr><td>iPhone 5s</td><td>iOS 8.4</td><td>Baseline start (cold)</td><td>649 ms</td></tr>
 <tr><td>iPhone 5s</td><td>iOS 8.4</td><td>Angular start (cold)</td><td>1875 ms</td></tr>
