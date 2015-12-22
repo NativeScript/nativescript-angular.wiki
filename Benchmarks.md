@@ -54,7 +54,7 @@
 
 <tr><td>iPhone 5s</td><td>iOS 8.4</td><td>Baseline start (cold)</td><td>603 ms</td></tr>
 <tr><td>iPhone 5s</td><td>iOS 8.4</td><td>Baseline start (cold webpack not minified)</td><td>346 ms</td></tr>
-<tr><td>iPhone 5s</td><td>iOS 8.4</td><td>Baseline start (cold webpack not minified)</td><td>352 ms</td></tr>
+<tr><td>iPhone 5s</td><td>iOS 8.4</td><td>Baseline start (cold webpack minified)</td><td>352 ms</td></tr>
 <tr><td>iPhone 5s</td><td>iOS 8.4</td><td>Angular start (cold)</td><td>1875 ms</td></tr>
 <tr><td>iPhone 5s</td><td>iOS 8.4</td><td>Angular start (webpack not minified)</td><td>736 ms</td></tr>
 <tr><td>iPhone 5s</td><td>iOS 8.4</td><td>Angular start (webpack minified)</td><td>650 ms</td></tr>
