@@ -1,7 +1,7 @@
 # Versions
 
-* Angular 2 Alpha 44
-* NativeScript modules ~1.5 (unofficial build)
+* Angular 2 Beta 0
+* NativeScript modules 1.5.1
 
 # Tree Bench
 
@@ -50,8 +50,10 @@
 
 <tr><td>iPhone 5s</td><td>iOS 8.4</td><td>Baseline start (cold)</td><td>649 ms</td></tr>
 <tr><td>iPhone 5s</td><td>iOS 8.4</td><td>Baseline start (warm)</td><td>486 ms</td></tr>
-<tr><td>iPhone 5s</td><td>iOS 8.4</td><td>Angular start (cold)</td><td>1531 ms</td></tr>
+<tr><td>iPhone 5s</td><td>iOS 8.4</td><td>Angular start (cold)</td><td>1875 ms</td></tr>
 <tr><td>iPhone 5s</td><td>iOS 8.4</td><td>Angular bootstrap (cold)</td><td>247 ms</td></tr>
 <tr><td>iPhone 5s</td><td>iOS 8.4</td><td>Angular start (hot)</td><td>1342 ms</td></tr>
 <tr><td>iPhone 5s</td><td>iOS 8.4</td><td>Angular bootstrap (hot)</td><td>235 ms</td></tr>
+<tr><td>iPhone 5s</td><td>iOS 8.4</td><td>Angular start (webpack not minified)</td><td>736 ms</td></tr>
+<tr><td>iPhone 5s</td><td>iOS 8.4</td><td>Angular start (webpack minified)</td><td>650 ms</td></tr>
 </table>
