@@ -35,25 +35,22 @@
 
 <table>
 <tr><th>Device</th><th>OS</th><th>Test</th><th>Time</th></tr>
-<tr><td>Nexus 5</td><td>Android 4.4.4</td><td>Baseline start (cold)</td><td>1495 ms</td></tr>
+<tr><td>Nexus 5</td><td>Android 4.4.4</td><td>Baseline start (cold)</td><td>1601 ms</td></tr>
+<tr><td>Nexus 5</td><td>Android 4.4.4</td><td>Baseline start (webpack not minified)</td><td>1431 ms</td></tr>
+<tr><td>Nexus 5</td><td>Android 4.4.4</td><td>Baseline start (webpack minified)</td><td>1332 ms</td></tr>
 <tr><td>Nexus 5</td><td>Android 4.4.4</td><td>Baseline start (warm)</td><td>1039 ms</td></tr>
-<tr><td>Nexus 5</td><td>Android 4.4.4</td><td>Angular start (cold)</td><td>2287 ms</td></tr>
-<tr><td>Nexus 5</td><td>Android 4.4.4</td><td>Angular bootstrap (cold)</td><td>598 ms</td></tr>
-<tr><td>Nexus 5</td><td>Android 4.4.4</td><td>Angular start (warm)</td><td>1887 ms</td></tr>
-<tr><td>Nexus 5</td><td>Android 4.4.4</td><td>Angular bootstrap (warm)</td><td>525 ms</td></tr>
+<tr><td>Nexus 5</td><td>Android 4.4.4</td><td>Angular start (cold)</td><td>2941 ms</td></tr>
+<tr><td>Nexus 5</td><td>Android 4.4.4</td><td>Angular start (webpack not minified)</td><td>2349 ms</td></tr>
+<tr><td>Nexus 5</td><td>Android 4.4.4</td><td>Angular start (webpack minified)</td><td>2050 ms</td></tr>
+<tr><td>Nexus 5</td><td>Android 4.4.4</td><td>Angular bootstrap (cold)</td><td>839 ms</td></tr>
+
 <tr><td>Galaxy S4</td><td>Android 4.4.2</td><td>Baseline start (cold)</td><td>2695 ms</td></tr>
-<tr><td>Galaxy S4</td><td>Android 4.4.2</td><td>Baseline start (warm)</td><td>1659 ms</td></tr>
 <tr><td>Galaxy S4</td><td>Android 4.4.2</td><td>Angular start (cold)</td><td>4377 ms</td></tr>
-<tr><td>Galaxy S4</td><td>Android 4.4.2</td><td>Angular bootstrap (cold)</td><td>1064 ms</td></tr>
-<tr><td>Galaxy S4</td><td>Android 4.4.2</td><td>Angular start (warm)</td><td>3179 ms</td></tr>
 <tr><td>Galaxy S4</td><td>Android 4.4.2</td><td>Angular bootstrap (warm)</td><td>1055 ms</td></tr>
 
 <tr><td>iPhone 5s</td><td>iOS 8.4</td><td>Baseline start (cold)</td><td>649 ms</td></tr>
-<tr><td>iPhone 5s</td><td>iOS 8.4</td><td>Baseline start (warm)</td><td>486 ms</td></tr>
 <tr><td>iPhone 5s</td><td>iOS 8.4</td><td>Angular start (cold)</td><td>1875 ms</td></tr>
-<tr><td>iPhone 5s</td><td>iOS 8.4</td><td>Angular bootstrap (cold)</td><td>247 ms</td></tr>
-<tr><td>iPhone 5s</td><td>iOS 8.4</td><td>Angular start (hot)</td><td>1342 ms</td></tr>
-<tr><td>iPhone 5s</td><td>iOS 8.4</td><td>Angular bootstrap (hot)</td><td>235 ms</td></tr>
+<tr><td>iPhone 5s</td><td>iOS 8.4</td><td>Angular bootstrap (cold)</td><td>410 ms</td></tr>
 <tr><td>iPhone 5s</td><td>iOS 8.4</td><td>Angular start (webpack not minified)</td><td>736 ms</td></tr>
 <tr><td>iPhone 5s</td><td>iOS 8.4</td><td>Angular start (webpack minified)</td><td>650 ms</td></tr>
 </table>
