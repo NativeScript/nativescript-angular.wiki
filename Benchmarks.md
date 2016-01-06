@@ -2,6 +2,7 @@
 
 * Angular 2 Beta 0
 * NativeScript modules 1.5.1
+* webpack (http://webpack.github.io/) 1.1
 
 # Tree Bench
 
@@ -32,6 +33,8 @@
 * Angular: An app containing the Angular codebase and the `nativescript-angular` package. Time measured between importing the `application` module including the base Angular objects (Component, View, etc) and the main page load. We also track the time it takes for the Angular bootstrap function to complete.
 * Cold: measuring startup time after installing the app.
 * Warm: measuring startup time after closing the app and then restarting it.
+
+* **Note - load times in Android are still not perfect! This will improve dramatically when we start using V8's memory cache as part of our next release. Use the metrics below to see the relative difference when using webpack only and stay tuned for much better Android load perf. See here for more info - https://github.com/NativeScript/android-runtime/issues/257**
 
 <table>
 <tr><th>Device</th><th>OS</th><th>Test</th><th>Time</th></tr>
