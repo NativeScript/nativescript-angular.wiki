@@ -12,16 +12,16 @@ The solution we chose was to build a custom router outlet. We named it `<page-ro
 
 ## Location strategy
 
-We provided our own location strategy implementation that mostly takes care of paged vs. single-page navigation states.
+We provided our own location strategy implementation that mostly takes care of paged vs. single-page navigation states. It contains it own navigation stack (similar to browsers `history` object) and triggers the native back navigation if needed.
 
 [src/nativescript-angular/router/ns-location-strategy.ts](https://github.com/NativeScript/nativescript-angular/blob/master/src/nativescript-angular/router/ns-location-strategy.ts)
 
 ## nsRouterLink directive
 
-This one is similar to the `RouterLink` stock directive. Perhaps we need a better name since you usually use it on tappable items that aren't really links.
+This one is similar to the `RouterLink` stock directive. Perhaps we need a better name since you usually use it on tappable items that aren't really links. Other option we are considering it to rename it to `RouterLink` so that developers use the same markup for both web and mobile apps. 
 
 [src/nativescript-angular/router/ns-router-link.ts](https://github.com/NativeScript/nativescript-angular/blob/master/src/nativescript-angular/router/ns-router-link.ts)
 
 ## Problems and challenges
 
-Navigating back to a page requires us to update the current child router of the parent router with the child router of the previously cached component. We use a hack to achieve that -- setting the parent router's `_childRouter` field directly ([code](https://github.com/NativeScript/nativescript-angular/blob/master/src/nativescript-angular/router/page-router-outlet.ts#L245-L253)). It would be great if there was an official API to do that.
+Navigating back to a page requires us to update the current child router of the parent router with the child router of the previously cached component. This is needed to support nested navigation in outlets inside that previous component. We use a hack to achieve that - setting the parent router's `_childRouter` field directly ([code](https://github.com/NativeScript/nativescript-angular/blob/master/src/nativescript-angular/router/page-router-outlet.ts#L245-L253)). It would be great if there was an official API to do that. We still haven't tested aux routes and outlets, as we are not sure if those are useful in mobile-apps, but we expect similar challenges if we decide to support them.
