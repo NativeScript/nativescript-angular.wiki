@@ -27,18 +27,20 @@ A nice convenience we have provided is the ability to fetch files from your app 
 your-folder
   |-- app
      |-- App_Resources
-     |-- data.json
+     |-- assets/data.json
+     |-- assets/image.png
      |-- app.component.ts
      |-- app.ts
+     |-- etc.
 ```
 You can fetch `data.json` like this:
 ```
-this.http.get('~/data.json').map(res => res.json()).subscribe((response: any) => {
+this.http.get('~/assets/data.json').map(res => res.json()).subscribe((response: any) => {
   // handle json response data
 });
 ```
 
 This is also consistent with how you may use NativeScript's `Image` component:
 ```
-<Image src="~/image.png"></Image>
+<Image src="~/assets/image.png"></Image>
 ```
