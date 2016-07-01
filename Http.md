@@ -1,5 +1,3 @@
-## Http
-
 You can use Angular's [Http](https://angular.io/docs/ts/latest/api/http/index/Http-class.html) service with NativeScript. In addition, you can also use it to fetch resources from your app bundle. Instead of using Angular's `HTTP_PROVIDERS`, use `NS_HTTP_PROVIDERS` instead:
 
 ```
