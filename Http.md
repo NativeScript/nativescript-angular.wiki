@@ -1,0 +1,46 @@
+## Http
+
+You can use Angular's [Http](https://angular.io/docs/ts/latest/api/http/index/Http-class.html) service with NativeScript. In addition, you can also use it to fetch resources from your app bundle. Instead of using Angular's `HTTP_PROVIDERS`, use `NS_HTTP_PROVIDERS` instead:
+
+```
+import {NS_HTTP_PROVIDERS} from 'nativescript-angular/http';
+
+nativeScriptBootstrap(AppComponent, [NS_HTTP_PROVIDERS])
+```
+*OR* you may add them on the component level:
+
+```
+@Component({
+    selector: 'app',
+    template: `
+    <StackLayout>
+        <Button text="Load file..." (tap)='loadFile()'></Button>
+    </StackLayout>
+    `,
+    providers: [NS_HTTP_PROVIDERS]
+})
+export class AppComponent {
+...
+```
+
+A nice convenience we have provided is the ability to fetch files from your app bundle just as you would local resources from your web server. With an app directory structure (**in part**) like this:
+
+```
+your-folder
+  |-- app
+     |-- App_Resources
+     |-- data.json
+     |-- app.component.ts
+     |-- app.ts
+```
+You can fetch `data.json` like this:
+```
+this.http.get('~/data.json').map(res => res.json()).subscribe((response: any) => {
+  // handle json response data
+});
+```
+
+This is also consistent with how you may use NativeScript's `Image` component:
+```
+<Image src="~/image.png"></Image>
+```
