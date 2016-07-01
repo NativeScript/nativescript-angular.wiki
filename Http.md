@@ -2,13 +2,15 @@ You can use Angular's [Http](https://angular.io/docs/ts/latest/api/http/index/Ht
 
 ```
 import {NS_HTTP_PROVIDERS} from 'nativescript-angular/http';
-import {Http} from '@angular/http';
 
 nativeScriptBootstrap(AppComponent, [NS_HTTP_PROVIDERS])
 ```
 *OR* you may add them on the component level:
 
 ```
+import {NS_HTTP_PROVIDERS} from 'nativescript-angular/http';
+import {Http} from '@angular/http';
+
 @Component({
     selector: 'app',
     template: `
