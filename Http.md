@@ -2,6 +2,7 @@ You can use Angular's [Http](https://angular.io/docs/ts/latest/api/http/index/Ht
 
 ```
 import {NS_HTTP_PROVIDERS} from 'nativescript-angular/http';
+import {Http} from '@angular/http';
 
 nativeScriptBootstrap(AppComponent, [NS_HTTP_PROVIDERS])
 ```
@@ -18,7 +19,9 @@ nativeScriptBootstrap(AppComponent, [NS_HTTP_PROVIDERS])
     providers: [NS_HTTP_PROVIDERS]
 })
 export class AppComponent {
-...
+
+  constructor(private http: Http) {}
+  ...
 ```
 
 A nice convenience we have provided is the ability to fetch files from your app bundle just as you would local resources from your web server. With an app directory structure (**in part**) like this:
