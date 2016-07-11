@@ -8,11 +8,11 @@ Our goal is to allow for the usual Angular2 "single-page" navigation model to ke
 
 The solution we chose was to build a custom router outlet. We named it `<page-router-outlet>` that always creates new pages and loads components inside. Building a router outlet is not a trivial task, but we achieved significant progress using the stock router outlet code and some of the custom router implementations for the web. (There are a few outlet implementations on the web that seem to mostly implement component caching.)
 
-[nativescript-angular/router/page-router-outlet.ts](https://github.com/NativeScript/nativescript-angular/blob/master/nativescript-angular/router/page-router-outlet.ts)
-
 The `<page-router-outlet>` works in sync with the native navigation. The way that works is:
  - When navigating **forward** the current components are **not deactivated**. A new page is created to host the new component and the application navigates to that page.
  - When navigation **backwards** the current components are deactivated. However, instead of creating new component instance, native back navigation is executed which shows the previous page and the cached components that were on it (which raises some [problems](#problems-and-challenges)).
+
+[nativescript-angular/router/page-router-outlet.ts](https://github.com/NativeScript/nativescript-angular/blob/master/nativescript-angular/router/page-router-outlet.ts)
 
 ## Location strategy
 
