@@ -3,7 +3,16 @@ You can use Angular's [Http](https://angular.io/docs/ts/latest/api/http/index/Ht
 ```
 import {NS_HTTP_PROVIDERS} from 'nativescript-angular/http';
 
-nativeScriptBootstrap(AppComponent, [NS_HTTP_PROVIDERS])
+@NgModule({
+  // etc.,
+  declarations: [AppComponent],
+  bootstrap: [AppComponent],
+  providers: [NS_HTTP_PROVIDERS],
+  // etc.
+})
+export class AppModule {}
+
+platformNativeScriptDynamic().bootstrapModule(NativeModule);
 ```
 *OR* you may add them on the component level:
 
