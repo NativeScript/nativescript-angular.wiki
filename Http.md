@@ -12,7 +12,7 @@ import {NS_HTTP_PROVIDERS} from 'nativescript-angular/http';
 })
 export class AppModule {}
 
-platformNativeScriptDynamic().bootstrapModule(NativeModule);
+platformNativeScriptDynamic().bootstrapModule(AppModule);
 ```
 *OR* you may add them on the component level:
 
