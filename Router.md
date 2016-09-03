@@ -1,18 +1,14 @@
-# **Angular ^RC5**
-Please refer to the [nativescript-sdk-examples-ng](https://github.com/NativeScript/nativescript-sdk-examples-ng) repository for examples on how to implement the new method of bootstrapping, `platformNativeScriptDynamic().bootstrapModule(AppComponentModule)`.
-
-* [app/main.ts](https://github.com/NativeScript/nativescript-sdk-examples-ng/blob/master/app/main.ts)
-* [app/app.routes.ts](https://github.com/NativeScript/nativescript-sdk-examples-ng/blob/master/app/app.routes.ts)
-
-
-***
-
-
 # Router support - design overview
 
 Mobile apps built with NativeScript come with their own navigation model based on Page objects which occupy the full screen width. You can navigate between them using animated transitions, but the biggest difference with classical web apps is that your application objects survive navigations.
 
 Our goal is to allow for the usual Angular2 "single-page" navigation model to keep working in the same way as it does on the web, and extend it so that users could specify that certain components should be activated in another page (specifying transitions, etc). You should be able (working right now) to nest stock router outlets in components loaded by "page" router outlets, and achieve a hybrid navigation that goes to a specific page and then activates some component.
+
+## Angular ^RC5
+Please refer to the [nativescript-sdk-examples-ng](https://github.com/NativeScript/nativescript-sdk-examples-ng) repository for examples on how to implement the new method of bootstrapping, `platformNativeScriptDynamic().bootstrapModule(AppComponentModule)`.
+
+* [app/main.ts](https://github.com/NativeScript/nativescript-sdk-examples-ng/blob/master/app/main.ts)
+* [app/app.routes.ts](https://github.com/NativeScript/nativescript-sdk-examples-ng/blob/master/app/app.routes.ts)
 
 ## Page router outlet
 
