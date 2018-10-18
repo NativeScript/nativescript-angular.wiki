@@ -36,7 +36,7 @@ The main thing is that we setup and pass in `hmrOptions` to the platform bootstr
 
 > Note: You might have to change the following line `module['hot'].accept(["./app.module"])` to match the path to your `AppModule`. It should be the same path as the import statement at the start of the file (this one: `import { AppModule } from "./app.module";`).
 
-That's it! You can now use `$: tns run [ios/android] --hmr`
+That's it! You can now use `$: tns run [ios/android] --hmr`!
 
 ### Why So Complicated?
 _But why don't you just automatically insert this code with a webpack loader?_
