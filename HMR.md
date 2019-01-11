@@ -1,6 +1,8 @@
 # Hot Module Replacement
 With NativeScript 5.0 there is an option to run your project with Hot Module Replacement enabled. You need to have `nativescript-dev-webpack` plugin in your project as HMR depends on webpack to work.
 
+> Note: refer to [NativeScript 5.2 HMR with Angular](https://github.com/NativeScript/nativescript-angular/wiki/NativeScript-5.2-HMR-with-Angular) for upgrade instructions.
+
 ## Enable HMR in NativeScript Angular Project
 In NS angular you will have to add a code that accepts the "hot" changes inside the entry module of your app (usually `main.ts`). Here is a sample `main.ts` file you can use:
 
