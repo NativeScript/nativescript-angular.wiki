@@ -57,8 +57,8 @@ Two main things here:
 [Here](https://github.com/NativeScript/ng-ns-hmr/compare/5.1.0...5.2.0#diff-8cfead41d88ad47d44509a8ab0a109ad) is a diff of how the sample `main.ts` file looks in version 5.0/5.1 in comparison with version 5.2.
 
 There are two main changes:
-- the `hmrUpdate()` function calls are no more,
-- an accept `callback` function is needed.
+- the `hmrUpdate()` function calls are no more - they are now handled internally,
+- an accept `callback` function is needed in order the application to react to the updates.
 
 The sample [`main.ts`](https://github.com/NativeScript/nativescript-angular/wiki/NativeScript-5.2-HMR-with-Angular#enable-hmr-in-nativescript-angular-projects) for version 5.2 and [`livesync-navigation.ts`](https://github.com/NativeScript/nativescript-angular/wiki/HMR#bonus) files are avilable in
 [this gist](https://gist.github.com/vchimev/070882801470d203ca7840b731cb175e).
