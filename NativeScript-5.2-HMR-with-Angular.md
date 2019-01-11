@@ -38,9 +38,7 @@ if (module["hot"]) {
     // Path to your app module.
     // You might have to change it if your module is in a different place.
     module["hot"].accept(["./app/app.module"], () => {
-        // Currently the context is needed only for application style modules.
-        const moduleContext = {};
-        global["hmrRefresh"](moduleContext);
+        global["hmrRefresh"]();
     });
 }
 
