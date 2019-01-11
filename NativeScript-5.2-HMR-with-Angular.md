@@ -62,5 +62,5 @@ There are two main changes:
 - the `hmrUpdate()` function calls are no more,
 - an accept `callback` function is needed.
 
-
-
+The sample [`main.ts`](https://github.com/NativeScript/nativescript-angular/wiki/NativeScript-5.2-HMR-with-Angular#enable-hmr-in-nativescript-angular-projects) for version 5.2 and [`livesync-navigation.ts`](https://github.com/NativeScript/nativescript-angular/wiki/HMR#bonus) files are avilable in
+[this gist](https://gist.github.com/vchimev/070882801470d203ca7840b731cb175e).
