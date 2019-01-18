@@ -33,7 +33,7 @@ if (module["hot"]) {
         livesyncCallback: (platformReboot) => {
             setTimeout(platformReboot, 0);
         },
-    }
+    };
 
     // Path to your app module.
     // You might have to change it if your module is in a different place.
