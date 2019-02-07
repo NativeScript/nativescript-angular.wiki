@@ -21,9 +21,9 @@ The {N} 5.2 release improves the HMR feature by:
 
 The snippet is automatically added to the entry module while bundling by the `nativescript-dev-webpack` plugin. Therefore, you could safely **remove** the manual accept of *hot* changes. However:
 - if you prefer the code to stay, you **have to update it** as described below,
-- if you would like to handle customly the acceptance of *hot* changes (i.e. pass different `options` object), still need to update the source code in the entry module based on the sample below. Then it will take the lead and execute over the auto-generated code.
+- if you would like to customize the acceptance of *hot* changes (i.e. pass different `options` object), still need to update the source code in the entry module based on the sample below. Then it will take the lead and execute over the auto-generated code.
 
-### How to disable code snippet to accept *hot* changes auto-generation? 
+### How to disable code snippet auto-generation to accept *hot* changes? 
 
 You could disable code snippet to accept *hot* changes auto-generation by commenting out [this](https://github.com/NativeScript/nativescript-dev-webpack/blob/master/templates/webpack.angular.js#L64) line in the `webpack.config.js` file of your NativeScript Angular project.
 
