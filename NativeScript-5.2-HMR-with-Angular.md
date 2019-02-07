@@ -70,7 +70,7 @@ Two main things here:
 
 > Note: you may have to change the path in this line `module["hot"].accept(["./app/app.module"], () => {` to match the path to your `AppModule`.
 
-### Changes
+### Code Snippet Changes
 
 [Here](https://github.com/NativeScript/ng-ns-hmr/compare/5.1.0...5.2.0#diff-8cfead41d88ad47d44509a8ab0a109ad) is a diff of how the sample `main.ts` file looks in version 5.0/5.1 in comparison with version 5.2:
 
