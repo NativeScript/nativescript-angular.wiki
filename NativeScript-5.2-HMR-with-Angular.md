@@ -10,7 +10,7 @@ The {N} 5.2 release improves the HMR feature by:
 
 - follow the [upgrade instructions](https://docs.nativescript.org/releases/upgrade-instructions),
 - make sure the project refers to `tns-core-modules@5.2.0` dependency and `nativescript-dev-webpack@0.20.0` devDependency,
-- update the `webpack.config.file` by executing the `./node_modules/.bin/update-ns-webpack --configs --deps` command,
+- update the `webpack.config.js` file by executing the `./node_modules/.bin/update-ns-webpack --configs --deps` command,
 - remove the code to accept *hot* changes inside the entry module descibed [here](https://github.com/NativeScript/nativescript-angular/wiki/HMR).
 
 ### What happened to the code snippet to accept *hot* changes?
