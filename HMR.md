@@ -41,6 +41,7 @@ The main thing is that we set up and pass in `hmrOptions` to the platform bootst
 
 That's it! You can now use `$: tns run [ios/android] --hmr`!
 
+> **Note:** With NativeScript 5.2 the above code is automatically generated and inserted so no manual changes are needed.
 
 ### Why So Complicated?
 _But why don't you just automatically insert this code with a webpack loader?_
