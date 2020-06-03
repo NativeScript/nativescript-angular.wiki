@@ -19,7 +19,7 @@ You can disable Ivy anytime by adding this to your project's `tsconfig.json` wit
 }
 ```
 
-1. Update your `package.json` to have the minimum following `dependencies`:
+1. Update your `package.json` to have the minimum following `dependencies` and `devDependencies`:
 
 ```
 "dependencies": {
@@ -37,6 +37,12 @@ You can disable Ivy anytime by adding this to your project's `tsconfig.json` wit
   "rxjs": "~6.5.5",
   "typescript": "~3.8.3",
   "zone.js": "^0.10.3"
+},
+"devDependencies": {
+  "@angular/compiler-cli": "~9.1.0",
+  "@ngtools/webpack": "~9.1.0",
+  "nativescript-dev-webpack": "~1.5.0",
+  "typescript": "~3.8.3"
 }
 ```
 
