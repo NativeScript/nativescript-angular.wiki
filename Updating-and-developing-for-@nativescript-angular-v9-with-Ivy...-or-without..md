@@ -52,7 +52,7 @@ This will help ensure `ngcc` (Ivy compatibility compiler) will properly cross co
 
 ```
 "scripts": {
-  "ngcc": "ngcc --properties es2015 module main --first-only"
+  "ngcc": "ngcc --properties es2015 module main --first-only",
   "postinstall": "npm run ngcc"
 }
 ```
