@@ -83,7 +83,7 @@ module.exports = {
 };
 ```
 
-4. Adjust your projects `tsconfig.json` to be similar to this (mainly note the `libs` and `files` entries):
+4. Adjust your projects `tsconfig.json` to be similar to this (mainly note the `lib` and `files` entries):
 
 ```
 {
