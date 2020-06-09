@@ -203,6 +203,20 @@ module.exports = {
         /@nativescript\/core\//
       ]
     },
+    "nativescript-localize": {
+      entryPoints: {
+        ".": {
+          override: {
+            main: "./angular.js",
+            typings: "./angular.d.ts",
+          },
+          ignoreMissingDependencies: true,
+        },
+      },
+      ignorableDeepImportMatchers: [
+        /@nativescript\/core\//
+      ]
+    },
     "nativescript-datetimepicker": {
       entryPoints: {
         ".": {
