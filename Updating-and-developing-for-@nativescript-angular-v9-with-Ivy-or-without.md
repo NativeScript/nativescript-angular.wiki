@@ -35,7 +35,6 @@ You can disable Ivy anytime by adding this to your project's `tsconfig.json` wit
   "@nativescript/angular": "^9.0.0",
   "@nativescript/core": "~6.5.0",
   "rxjs": "~6.5.5",
-  "typescript": "~3.8.3",
   "zone.js": "^0.10.3"
 },
 "devDependencies": {
