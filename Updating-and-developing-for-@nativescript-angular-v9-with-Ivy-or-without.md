@@ -107,8 +107,8 @@ module.exports = {
             ]
         }
     },
-    "includes": [
-      "references.d.ts"
+    "include": [
+      "reference.d.ts"
     ],
     "files": [
       "./app/main.ts"
